@@ -83,5 +83,4 @@ The benchmark script runs the configured experiments and saves the results in `r
 ## Conclusion
 
 The experiments show that OpenMP with local maps and two threads achieved the best average execution time among the tested configurations. MPI with four processes also performed well. OpenMP critical sections introduced synchronization overhead, while the Python Socket implementation had higher execution time due to communication and coordination overhead.
-
 These results demonstrate that parallel performance depends on the implementation strategy, workload distribution, synchronization, and communication overhead.
